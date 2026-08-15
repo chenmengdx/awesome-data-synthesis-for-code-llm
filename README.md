@@ -91,6 +91,8 @@ This repository accompanies our survey paper 👉 "***Mastering the Craft of Dat
 
 #### 4.1 [Data Synthesis](#41-data-synthesis)
 
+- Wang et al, Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models, 2026. [[pdf](https://arxiv.org/abs/2607.12463)] [[code](https://github.com/TIGER-AI-Lab/FIM-Midtraining)] [[data](https://huggingface.co/datasets/TIGER-Lab/FIM-Midtraining-400K)]
+
 - Gunasekar et al, Textbooks are all you need, 2023. [[pdf](https://www.microsoft.com/en-us/research/publication/textbooks-are-all-you-need/)]
 
 - Li et al, Textbooks Are All You Need II: phi-1.5 technical report, 2023. [[pdf](https://arxiv.org/abs/2309.05463)]
@@ -198,4 +200,3 @@ This repository accompanies our survey paper 👉 "***Mastering the Craft of Dat
 - Riddell et al, Quantifying Contamination in Evaluating Code Generation Capabilities of Language Models, 2024. [[pdf](https://aclanthology.org/2024.acl-long.761.pdf)]
 
 - 🔥 Wang et al, How Do Your Code LLMs Perform? Empowering Code Instruction Tuning with Really Good Data, 2024. [[pdf](https://aclanthology.org/2024.emnlp-main.777.pdf)]
-
